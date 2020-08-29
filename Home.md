@@ -8,3 +8,4 @@ To enable greater utility of the SynBioHub platform, it is necessary to extend i
 
 # Plugin Working Mechanism
 
+![plugin working mechanism](https://github.com/alicelh/sequence-view-plugin/blob/master/public/plugin.png)
