@@ -44,12 +44,7 @@ app.post('/Run', async (req, res) => {
     // Get SBOL file content string
     const csv = await getFileData(url);
     // parse SBOL file to get data for sequence view rendering
-    const {
-      displayList,
-      parts
-    } = await filesToParts(csv, {
-      topLevel: top_level
-    });
+    const { displayList, parts } = await filesToParts(csv, { topLevel: top_level });
 
     const propdata = {
       style: {
