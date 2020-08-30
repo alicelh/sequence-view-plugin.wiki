@@ -9,3 +9,12 @@ To enable greater utility of the SynBioHub platform, it is necessary to extend i
 # Plugin Working Mechanism
 
 ![plugin working mechanism](https://github.com/alicelh/sequence-view-plugin/blob/master/public/plugin.png)
+
+Visualization plugin is called when a part page is rendered. In Phase 1, the status of the plugin is checked to ensure it is ready to serve requests. Then the plugin evaluates its ability to run by comparing the data type received to the data types it can handle in Phase 2. Here the Sequence View Plugin can only handle the page having the data type of "Component". Finally, in Phase 3, SynBioHub will send metadata about the part and links to its SBOL to the plugin engine. The plugin can use this data to make a webpage visualizing the sequence of the part. The webpage is described using HTML, which the plugin sends to SynBioHub to be displayed. SynBioHub will asynchronously update the part page to contain the rendered HTML webpage.
+
+# Technology
+
+**Plugin Server**: Express.js
+**Visualization Script**: React + Webpack + Babel
+**SBOL Parsing**: [sboljs](https://github.com/SynBioDex/sboljs) + [sbolmeta](https://github.com/ICO2S/sbolmeta)
+**Library for visualization**: [visbol-js](https://github.com/VisBOL/visbol-js/tree/visbol_redesign) + [SeqViz](https://github.com/Lattice-Automation/seqviz)
