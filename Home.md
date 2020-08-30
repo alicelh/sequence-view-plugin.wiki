@@ -115,4 +115,22 @@ The visualization can be split into two parts, VisBOL and SeqViz. They shared th
 
 ![selection](https://github.com/alicelh/sequence-view-plugin/blob/master/images/selection.png)
 
+# Installation
+
+Follow the instructions on the [GitHub README](https://github.com/SynBioHub/synbiohub#manual-installation) to install SynBioHub locally on your system and start the SynBioHub process. In the Admin module, configure the plugin as follows:
+
+![configuration](./images/configuration.png)
+
+1. Clone the Sequence View Plugin repository `git clone git@github.com:alicelh/sequence-view-plugin.git`
+2. Change to the  Sequence View Plugin directory `cd sequence-view-plugin`
+3. Install all the dependencies `npm install`
+4. Start the plugin server `npm start`
+5. When you change the plugin code and want to see the updated effect in the interface, use `npm run dev`
+
 # Future Work
+
+1. The current plugin does not support SBOL files in which lack the whole sequence element description. This usually happens for some components which have multilayer ComponentDefinition. It needs more consideration to extract the whole sequence from this kind of SBOL file.
+
+2. Support linear format display in plasmid viewer
+
+3. Optimize the render process
