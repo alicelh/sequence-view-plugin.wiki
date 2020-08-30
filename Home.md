@@ -83,3 +83,5 @@ app.post('/Run', async (req, res) => {
   }
 })
 ```
+
+The visualization can be split into two parts, VisBOL and SeqViz. They shared the same selection and events using React Context to implement the viewer interaction.
