@@ -20,6 +20,8 @@ To enable greater utility of the SynBioHub platform, it is necessary to extend i
 
 Visualization plugin is called when a part page is rendered. In Phase 1, the status of the plugin is checked to ensure it is ready to serve requests. Then the plugin evaluates its ability to run by comparing the data type received to the data types it can handle in Phase 2. Here the Sequence View Plugin can only handle the page having the data type of "Component". Finally, in Phase 3, SynBioHub will send metadata about the part and links to its SBOL to the plugin engine. The plugin can use this data to make a webpage visualizing the sequence of the part. The webpage is described using HTML, which the plugin sends to SynBioHub to be displayed. SynBioHub will asynchronously update the part page to contain the rendered HTML webpage.
 
+More information about SynBioHub plugin can be found in this paper([Extending SynBioHub’s Functionality with Plugins](https://pubs.acs.org/doi/10.1021/acssynbio.0c00056))
+
 # Technology
 
 **Plugin Server**: Express.js
