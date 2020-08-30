@@ -106,3 +106,13 @@ The visualization can be split into two parts, VisBOL and SeqViz. They shared th
 │   └── app.js # Project entry point
 └── start.js # Use babel to compile server.js code
 ```
+
+# Function Description
+
+![highlight](https://github.com/alicelh/sequence-view-plugin/blob/master/images/highlight.png)
+
+![selection2](https://github.com/alicelh/sequence-view-plugin/blob/master/images/selection2.png)
+
+![selection](https://github.com/alicelh/sequence-view-plugin/blob/master/images/selection.png)
+
+# Future Work
