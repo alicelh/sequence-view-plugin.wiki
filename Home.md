@@ -15,6 +15,9 @@ Visualization plugin is called when a part page is rendered. In Phase 1, the sta
 # Technology
 
 **Plugin Server**: Express.js
+
 **Visualization Script**: React + Webpack + Babel
+
 **SBOL Parsing**: [sboljs](https://github.com/SynBioDex/sboljs) + [sbolmeta](https://github.com/ICO2S/sbolmeta)
+
 **Library for visualization**: [visbol-js](https://github.com/VisBOL/visbol-js/tree/visbol_redesign) + [SeqViz](https://github.com/Lattice-Automation/seqviz)
