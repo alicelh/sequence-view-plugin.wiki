@@ -109,6 +109,13 @@ The visualization can be split into two parts, VisBOL and SeqViz. They shared th
 
 # Function Description
 
+- SBOL visual glyph display, sequence visualization, and interaction with each other.
+- Support distinguishing the SequenceAnnotation with multiple ranges(The ranges of the same SequenceAnnotation will be rendered using the same color)
+- Support the selection of single or multiple ranges and their sequence copy
+- Support dragging on plasmid viewer or sequence viewer to create a selection
+- Tooltip display when hovering on SBOL visual glyph and sequence annotation of sequence viewer
+- Support page jumping when double click component's SBOL visual glyph
+
 ![highlight](https://github.com/alicelh/sequence-view-plugin/blob/master/images/highlight.png)
 
 ![selection2](https://github.com/alicelh/sequence-view-plugin/blob/master/images/selection2.png)
