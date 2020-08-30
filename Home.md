@@ -6,6 +6,12 @@ As a design repository for Synthetic Biology, SynBioHub enables genetic componen
 
 To enable greater utility of the SynBioHub platform, it is necessary to extend its capability in a manner that will enhance its usability to genetic wet-lab workers, creating better synergy between the digital and physical workflows. When creating or using genetic designs in the laboratory, experimentalists frequently want to interrogate the information for specific DNA ‘parts’ prior to using them. The annotation of a DNA sequence will define which strings of the DNA nucleotide sequence encode specific functions. Being able to visualize the correlation of sequence to function is critical for experimentalists. Sequence View Plugin is such a visualization tool to enhance the usability of the platform and facilitate the integration of digital and physical workflows.
 
+# Goals
+
+1. Integrate [SeqViz](​https://tools.latticeautomation.com/seqviz/​) into SynBioHub as a plugin. 
+2. Show functional annotation for the sequence using visbol.
+3. Add interaction between SBOL glyphs and sequence view to better explore the sequence. 
+
 # Plugin Working Mechanism
 
 ![plugin working mechanism](https://github.com/alicelh/sequence-view-plugin/blob/master/public/plugin.png)
