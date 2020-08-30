@@ -87,17 +87,14 @@ app.post('/Run', async (req, res) => {
 The visualization can be split into two parts, VisBOL and SeqViz. They shared the same selection and events using React Context to implement the viewer interaction.
 
 # File Structure
+```
 ./sequence-view-plugin
-├── config # Webpack
-│   ├── utils # Utils for common function 
-│   ├── seqviz # Interface rendering code
-│   │   ├── Circular # Plasmid Viewer
-│   │   ├── Linear # Sequence Viewer
-│   │   ├── Visbol # SBOL Visual Viewer
-│   │   ├── handlers # Selection and events handlers
-│   │   └── ...
-│   └── app.js # Project entry point
+├── config # Bundle the project
+│   ├── webpack.build.js # bundle the visualization module to seqviz.js
+│   └── ...
 ├── io # SBOL file parsing
+├── public # Serving static file folder
+├── server.js # Create Express Server
 ├── src # Code used for visualization rendering
 │   ├── utils # Utils for common function 
 │   ├── seqviz # Interface rendering code
@@ -107,11 +104,5 @@ The visualization can be split into two parts, VisBOL and SeqViz. They shared th
 │   │   ├── handlers # Selection and events handlers
 │   │   └── ...
 │   └── app.js # Project entry point
-├── index.ts # Program Entrance
-├── makeServer.ts # Create Express Server
-├── router.ts # Router Definition
-├── types # TypeScript Definitions
-│   ├── http.ts # TypeScript Definitions for HTTP Request
-│   ├── swagger.ts # TypeScript Definitions for Swagger Specification
-│   └── utils.ts # Minor TypeScript Definitions
-└── utils.ts # Util Functions
+└── start.js # Use babel to compile server.js code
+```
